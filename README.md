@@ -1,4 +1,4 @@
-# ALPHA: AnomaLous Physiological Health Assessment Using Large Language Models【AI Health Summit 2023】
+# HealthAssistantLLM: AnomaLous Physiological Health Assessment Using Large Language Models【AI Health Summit 2023】
 
 
 # Abstract
@@ -8,7 +8,7 @@ This study concentrates on evaluating the efficacy of Large Language Models (LLM
 
 # Dataset ([OPENSOURCE](https://github.com/McJackTang/LLM-HealthAssistant/tree/main/demo_data))
 ```
-ALPHA
+HealthAssistantLLM
 ├── light_1        # sceneario 
     ├── v01        # subject 
         ├── BVP.csv       # PPG waveform signal, 20fps    
@@ -46,10 +46,10 @@ In addition to textual information, dynamic medical vital images such as PPG or 
 </div>
 
 # Citation
-[ALPHA: AnomaLous Physiological Health Assessment Using Large Language Models](https://arxiv.org/abs/2311.12524)
+[HealthAssistantLLM: AnomaLous Physiological Health Assessment Using Large Language Models](https://arxiv.org/abs/2311.12524)
 ```
-@inproceedings{tang2023alpha,
-  title={ALPHA: AnomaLous Physiological Health Assessment Using Large Language Models},
+@inproceedings{tang2023HealthAssistantLLM,
+  title={HealthAssistantLLM: AnomaLous Physiological Health Assessment Using Large Language Models},
   author={Tang, Jiankai and Wang, Kegang and Hu, Hongming and Zhang, Xiyuxing and Wang, Peiyu and Liu, Xin and Wang, Yuntao},
   booktitle={AI Health Summit 23},
   year={2023}
