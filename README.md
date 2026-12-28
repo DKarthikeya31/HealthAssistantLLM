@@ -45,7 +45,7 @@ In addition to textual information, dynamic medical vital images such as PPG or 
 <img src='https://github.com/McJackTang/LLM-HealthAssistant/blob/main/figs/hr_bland_altman.png' width =50% height = 50%/>
 </div>
 
-# Citation
+# Citation:
 [HealthAssistantLLM: AnomaLous Physiological Health Assessment Using Large Language Models](https://arxiv.org/abs/2311.12524)
 ```
 @inproceedings{tang2023HealthAssistantLLM,
