@@ -35,7 +35,7 @@ In the pursuit of vital calculation, the primary objective involves tasking the 
 The objective of the multi-classification mission is to evaluate the health status based on the analysis of vital signs, encompassing various distinct and blended vital sign datasets in a manner similar to the structure outlined. This assessment adheres to the established guidelines <https://www.who.int/news-room/questions-and-answers/item/oxygen> provided by the World Health Organization (WHO). For example, an abnormal heart rate (HR) exceeding 100 and an extremely abnormal state surpassing 130 are indicative of deviations from the norm. Similarly, deviations in oxygen saturation (SpO2) are considered abnormal when falling below 95 and extremely abnormal when dropping below 92.
 <img src='https://github.com/McJackTang/LLM-HealthAssistant/blob/main/figs/Health Status Assessment.jpg' width = 100% height = 100%/>
 
-## Medical Image Analysis  
+## Medical Image Analysis:  
 In addition to textual information, dynamic medical vital images such as PPG or ECG play a crucial role in assessing the health condition of people. To evaluate the ability of the Large Language Model (LLM) to comprehend PPG graphs, a specialized GPT model was tasked with counting the cycles in the images and subsequently calculating the heart rate through analysis. **To the best of our knowledge, we are the first to design and fine-tune a GPTs model referred to as the "visual counter" accessible at https://chat.openai.com/g/g-SR8nCXyWI-visual-counter.** Our tailored GPTs model could achieve 0.556 MAE and 0.889 MAE for peak and trough count respectively, **which leads to 7.283 MAE and 9\% MAPE for heart rate estimation**.
 
 <div style="text-align: center;">
