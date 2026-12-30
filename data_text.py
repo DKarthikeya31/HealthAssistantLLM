@@ -10,7 +10,6 @@ import glob
 import zhipuai
         
 
-    
 def generate_gt(vitals,label='HR'):
     #label = 'HR' or 'SpO2' or 'BVP'
     #vitals = vitals_hr or vitals_spo2 or vitals_bvp
